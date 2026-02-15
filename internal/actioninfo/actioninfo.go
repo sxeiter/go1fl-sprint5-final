@@ -23,7 +23,7 @@ func Info(dataset []string, dp DataParser) {
 			log.Printf("Ошибка формирования информации: %v", err)
 			continue
 		}
-		// ВАЖНО: используем println() для добавления \n после строки от ActionInfo()
+
 		println(info)
 	}
 }
